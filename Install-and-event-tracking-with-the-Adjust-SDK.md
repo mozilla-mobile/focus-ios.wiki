@@ -1,5 +1,3 @@
-# Install and event tracking with the Adjust SDK
-
 TODO Write an introduction
 
 ## Data Collection
