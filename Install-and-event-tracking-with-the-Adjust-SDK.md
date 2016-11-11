@@ -1,9 +1,15 @@
+Focus (and Klar) track certain types of installs using a third party install tracking framework called Adjust. The intention is to determine the origin of Focus installs by answering the question, “Did this user on this device install Focus in response to a specific advertising campaign performed by Mozilla?”
+
+The Adjust framework is also used to collect basic usage data. For example how many people enable the Safari Content Blocker that is part of Focus. This allows Mozilla to improve the application based on how people use the application.
+
+### Adjust Messages
+
 The Adjust SDK collects and sends two types of messages to the Adjust backend:
 
 * At the start of a new session, a message is sent with basic system info and attribution info if present.
 * For specific user interface elements, an event message is triggered
 
-## Message Details
+The messages are documented below in more detail of what is sent in each HTTP request. There are also links to the source code to show where things happen.
 
 All messages are posted to a secure endpoint at `https://app.adjust.com` They are all `application/x-www-form-urlencoded` `POST` request.
 
