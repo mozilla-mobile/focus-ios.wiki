@@ -2,6 +2,8 @@ Focus (and Klar) track certain types of installs using a third party install tra
 
 The Adjust framework is also used to collect basic usage data. For example how many people enable the Safari Content Blocker that is part of Focus. This allows Mozilla to improve the application based on how people use the application.
 
+The framework consists of a software development kit (SDK) linked into Focus and a data-collecting Internet service backend run by the German company [adjust GmbH](https://www.adjust.com). The Adjust SDK is open source and MIT licensed. It is hosted at [github.com/adjust/ios-sdk](https://github.com/adjust/ios_sdk). Focus pulls in an unmodified copy of the SDK via Carthage. The [Cartfile](https://github.com/mozilla-mobile/focus/blob/master/Cartfile) contains the version of the framework that is being used. The SDK is documented at https://docs.adjust.com.
+
 ### Adjust Messages
 
 The Adjust SDK collects and sends two types of messages to the Adjust backend:
@@ -84,11 +86,11 @@ These parameters (including ones not exposed to Mozilla) are documented at https
 
 This message is very similar to the session message. It has an `event_token` parameter that contains the event code. Event codes are unique 6 letter strings. They are mapped to descriptive names in [Adjust-Focus.plist](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/Adjust-Focus.plist) and [Adjust-Klar.plist](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/Adjust-Klar.plist). That property list is read into the application by the [AdjustSettings](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/AdjustIntegration.swift#L36) class.
 
-A commented list of events that are collected can be found in the [AdjustEventName](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/AdjustIntegration.swift#L8) enum, which is listed here for completeness:
+A commented list of events that are collected can be found in the [AdjustEventName](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/AdjustIntegration.swift#L8) enum, which is listed here for convenience:
 
-> It is important to note that events are *counters*. Events do not contain any attibutes. They only record how often something happens. For example, the `search` event does *not* report what the user searched for. It only increments the counter of how many searches were done.
+> It is important to note that events are *counters*. Events do not contain any attributes. They only record how *often* something happens. For example, the `search` event does *not* report what the user searched for. It only increments the counter of how many searches were done. Also, Adjust combines all counters in a single global report, it is not possible to see per-user data.
 
-```
+```swift
 enum AdjustEventName: String {
     case browse = "Browse"                                     // When the user opens a url
     case search = "Search"                                     // When the user does a search
