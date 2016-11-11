@@ -4,6 +4,10 @@ The Adjust framework is also used to collect basic usage data. For example how m
 
 The framework consists of a software development kit (SDK) linked into Focus and a data-collecting Internet service backend run by the German company [adjust GmbH](https://www.adjust.com). The Adjust SDK is open source and MIT licensed. It is hosted at [github.com/adjust/ios-sdk](https://github.com/adjust/ios_sdk). Focus pulls in an unmodified copy of the SDK via Carthage. The [Cartfile](https://github.com/mozilla-mobile/focus/blob/master/Cartfile) contains the version of the framework that is being used. The SDK is documented at https://docs.adjust.com.
 
+## Adjust Integration
+
+The Adjust framework is abstracted via the [AdjustIntegration](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/AdjustIntegration.swift) class. All interaction with Adjust happens via this class.
+
 ## Adjust Messages
 
 The Adjust SDK collects and sends two types of messages to the Adjust backend:
