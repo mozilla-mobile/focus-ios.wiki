@@ -1,19 +1,105 @@
-TODO Write an introduction
+The Adjust SDK collects and sends two types of messages to the Adjust backend:
 
-## Data Collection
+* At the start of a new session, a message is sent with basic system info and attribution info if present.
+* For specific user interface elements, an event message is triggered
 
-### High-level Overview
+## Message Details
 
-TODO Describe what we collect
+All messages are posted to a secure endpoint at `https://app.adjust.com` They are all `application/x-www-form-urlencoded` `POST` request.
 
-### Detailed Description
+### Session Start Message
 
-TODO Show an attribution packet
+```
+bundle_id:               org.mozilla.ios.Focus
+tracking_enabled:        0
+language:                en
+country:                 CA
+app_version:             0
+device_name:             iPad6,3
+cpu_type:                CPU_SUBTYPE_ARM64_V8
+app_version_short:       2.0
+needs_response_details:  0
+ios_uuid:                7B7B1164-A403-4E6E-A303-38571958EB33
+attribution_deeplink:    1
+session_count:           1
+os_name:                 ios
+event_buffering_enabled: 0
+persistent_ios_uuid:     F9E80AC5-C2E7-4330-B706-25E67D61D37C
+idfv:                    8D452BFB-0692-4E8C-9DE0-7578486A872E
+hardware_name:           J127AP
+app_token:               xxxxxxxxxxxx
+os_version:              10.1
+environment:             production
+created_at:              2016-11-10T20:34:39.720Z-0500
+device_type:             iPad
+idfa:                    00000000-0000-0000-0000-000000000000
+sent_at:                 2016-11-10T20:34:39.787Z-0500
+```
 
-TODO Show a session status packet
+These parameters (including ones not exposed to Mozilla) are documented at https://partners.adjust.com/placeholders/
 
-TODO Show where events go
+### Event Message
 
-## Code
+The event message is sent when an instrumented part of the user interface is used. 
 
-TODO Show where in the application we integrate with Adjust, what code we use, how it is disabled, etc.
+```
+bundle_id:               org.mozilla.ios.Focus
+tracking_enabled:        0
+language:                en
+country:                 CA
+app_version:             0
+device_name:             iPad6,3
+cpu_type:                CPU_SUBTYPE_ARM64_V8
+app_version_short:       2.0
+needs_response_details:  0
+ios_uuid:                7B7B1164-A403-4E6E-A303-38571958EB33
+attribution_deeplink:    1
+event_count:             1
+session_count:           1
+os_name:                 ios
+session_length:          15
+event_buffering_enabled: 0
+persistent_ios_uuid:     F9E80AC5-C2E7-4330-B706-25E67D61D37C
+idfv:                    8D452BFB-0692-4E8C-9DE0-7578486A872E
+hardware_name:           J127AP
+app_token:               xxxxxxxxxxxx
+os_version:              10.1
+subsession_count:        1
+environment:             production
+time_spent:              15
+created_at:              2016-11-10T20:34:54.650Z-0500
+device_type:             iPad
+event_token:             xxxxxx
+idfa:                    00000000-0000-0000-0000-000000000000
+sent_at:                 2016-11-10T20:34:54.670Z-0500
+```
+
+These parameters (including ones not exposed to Mozilla) are documented at https://partners.adjust.com/placeholders/
+
+This message is very similar to the session message. It has an `event_token` parameter that contains the event code. Event codes are unique 6 letter strings. They are mapped to descriptive names in [Adjust-Focus.plist](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/Adjust-Focus.plist) and [Adjust-Klar.plist](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/Adjust-Klar.plist). That property list is read into the application by the [AdjustSettings](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/AdjustIntegration.swift#L36) class.
+
+A commented list of events that are collected can be found in the [AdjustEventName](https://github.com/mozilla-mobile/focus/blob/master/Blockzilla/AdjustIntegration.swift#L8) enum, which is listed here for completeness:
+
+> It is important to note that events are *counters*. Events do not contain any attibutes. They only record how often something happens. For example, the `search` event does *not* report what the user searched for. It only increments the counter of how many searches were done.
+
+```
+enum AdjustEventName: String {
+    case browse = "Browse"                                     // When the user opens a url
+    case search = "Search"                                     // When the user does a search
+    case clear = "Clear"                                       // When the user erases the browsing history
+    case openFirefox = "OpenInFirefox"                         // When the user opens the page in Firefox
+    case openSafari = "OpenInSafari"                           // When the user opens the page in Safari
+    case enableSafariIntegration = "EnableSafariIntegration"   // When the user enables the Safari blocklist
+    case disableSafariIntegration = "DisableSafariIntegration" // When the user disables the Safari blocklist
+    case enableBlockAds = "EnableBlockAds"                     // When the user enables Block Ad Trackers
+    case disableBlockAds = "DisableBlockAds"                   // When the user disables Block Ad Trackers
+    case enableBlockAnalytics = "EnableBlockAnalytics"         // When the user enables Block Analytics Trackers
+    case disableBlockAnalytics = "DisableBlockAnalytics"       // When the user disabled Block Analytics Trackers
+    case enableBlockSocial = "EnableBlockSocial"               // When the user enables Block Social Trackers
+    case disableBlockSocial = "DisableBlockSocial"             // When the user disables Block Social Trackers
+    case enableBlockOther = "EnableBlockOther"                 // When the user enables Block Other Content Trackers
+    case disableBlockOther = "DisableBlockOther"               // When the user disables Block Other Content Trackers
+    case enableBlockFonts = "EnableBlockFonts"                 // When the user enables Block Web Fonts
+    case disableBlockFonts = "DisableBlockFonts"               // When the user disables Block Web Fonts
+}
+```
