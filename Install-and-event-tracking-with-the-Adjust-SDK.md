@@ -21,6 +21,8 @@ All messages are posted to a secure endpoint at `https://app.adjust.com` They ar
 
 ### Session Start Message
 
+#### Request
+
 ```
 bundle_id:               org.mozilla.ios.Focus
 tracking_enabled:        0
@@ -50,7 +52,26 @@ sent_at:                 2016-11-10T20:34:39.787Z-0500
 
 These parameters (including ones not exposed to Mozilla) are documented at https://partners.adjust.com/placeholders/
 
+#### Response
+
+If the application was succesfully attributed to a specific campaign, details for that campaign are sent back as a JSON response:
+
+```
+{ "app_token": "xxxxxxxxxxxx",
+  "adid": "00000000000000000000",
+  "attribution" { "tracker_token": "xxxxxx",
+                  "tracker_name": "Network::CAMPAIGN::ADGROUP::CREATIVE",
+                  "network": "Network",
+                  "campaign":"CAMPAIGN",
+                  "adgroup":"ADGROUP",
+                  "creative":"CREATIVE" } }
+```
+
+The application has no use for this information and ignores it.
+
 ### Event Message
+
+#### Request
 
 The event message is sent when an instrumented part of the user interface is used. 
 
@@ -115,3 +136,21 @@ enum AdjustEventName: String {
     case disableBlockFonts = "DisableBlockFonts"               // When the user disables Block Web Fonts
 }
 ```
+
+#### Response
+
+If the application was succesfully attributed to a specific campaign, details for that campaign are sent back as a JSON response:
+
+```
+{ "app_token": "xxxxxxxxxxxx",
+  "adid": "00000000000000000000",
+  "attribution" { "tracker_token": "xxxxxx",
+                  "tracker_name": "Network::CAMPAIGN::ADGROUP::CREATIVE",
+                  "network": "Network",
+                  "campaign":"CAMPAIGN",
+                  "adgroup":"ADGROUP",
+                  "creative":"CREATIVE" } }
+```
+
+The application has no use for this information and ignores it.
+
