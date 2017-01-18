@@ -117,6 +117,7 @@ A commented list of events that are collected can be found in the [AdjustEventNa
 
 ```swift
 enum AdjustEventName: String {
+    // Introduced in Firefox Focus 2.0
     case browse = "Browse"                                     // When the user opens a url
     case search = "Search"                                     // When the user does a search
     case clear = "Clear"                                       // When the user erases the browsing history
@@ -134,6 +135,9 @@ enum AdjustEventName: String {
     case disableBlockOther = "DisableBlockOther"               // When the user disables Block Other Content Trackers
     case enableBlockFonts = "EnableBlockFonts"                 // When the user enables Block Web Fonts
     case disableBlockFonts = "DisableBlockFonts"               // When the user disables Block Web Fonts
+    // Introduced in Firefox Focus 3.0
+    case openFirefoxInstall = "OpenFirefoxInstall"             // When the user opens the App Store page for Firefox
+    case openSystemShare = "OpenSystemShare"                   // When the user opens the system share menu
 }
 ```
 
