@@ -14,12 +14,12 @@ The Adjust framework is abstracted via the [AdjustIntegration](https://github.co
 
 The Adjust SDK collects and sends two types of messages to the Adjust backend:
 
-* At the start of a new session, a *Sesion Message* is sent with basic system info and how often the app has been used
+* At the start of a new application session, a *Session Message* is sent with basic system info and how often the app has been used since the last time.
 * For specific user interface elements, an *Event Message* is sent
 
 The messages are documented below in more detail of what is sent in each HTTP request. There are also links to the source code to show where things happen.
 
-All messages are posted to a secure endpoint at `https://app.adjust.com` They are all `application/x-www-form-urlencoded` `POST` request.
+All messages are posted to a secure endpoint at `https://app.adjust.com`. They are all `application/x-www-form-urlencoded` `POST` request. Below you can find both requests (what Focus sends to Adjust) and the responses (that Adjust returns to Focus).
 
 ### Session Message
 
