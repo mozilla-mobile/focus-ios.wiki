@@ -1,3 +1,5 @@
+> **If there is anything in this document that is not clear, that requires more detail, please file a request through a [Github Issue](https://github.com/mozilla-mobile/focus/issues). Also feel free to submit corrections or additional information.**
+
 Focus (and Klar) track certain types of installs using a third party install tracking framework called Adjust. The intention is to determine the origin of Focus installs by answering the question, “Did this user on this device install Focus in response to a specific advertising campaign performed by Mozilla?”
 
 The Adjust framework is also used to collect basic usage data. For example how many people enable the Safari Content Blocker that is part of Focus. This allows Mozilla to improve the application based on how people use the application.
