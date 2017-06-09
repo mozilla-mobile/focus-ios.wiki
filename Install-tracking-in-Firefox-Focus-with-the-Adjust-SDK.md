@@ -4,7 +4,7 @@
 
 Firefox Focus (but not Firefox Klar) tracks certain types of installs using a third-party install tracking framework called Adjust. The intention is to determine the origin of Firefox Focus installs by answering the question, “Did this user on this device install Firefox Focus in response to a specific advertising campaign performed by Mozilla?”
 
-The framework consists of a software development kit (SDK) linked into Firefox Focus and a data-collecting Internet service backend run by the German company [adjust GmbH](https://www.adjust.com). The Adjust SDK is open source and MIT licensed. It is hosted at [github.com/adjust/ios-sdk](https://github.com/adjust/ios_sdk). Firefox Focus pulls in an unmodified copy of the SDK via Carthage. The [Cartfile](https://github.com/mozilla-mobile/focus/blob/master/Cartfile) contains the version of the framework that is being used. The SDK is documented at [https://docs.adjust.com](https://docs.adjust.com).
+The framework consists of a software development kit (SDK) linked into Firefox Focus and a data-collecting Internet service backend run by the German company [adjust GmbH](https://www.adjust.com). The Adjust SDK is open source and MIT licensed. It is hosted at [https://github.com/adjust/ios_sdk](https://github.com/adjust/ios_sdk). Firefox Focus pulls in an unmodified copy of the SDK via Carthage. The [Cartfile](https://github.com/mozilla-mobile/focus/blob/master/Cartfile) contains the version of the framework that is being used. The SDK is documented at [https://docs.adjust.com](https://docs.adjust.com).
 
 ## Adjust Integration
 
