@@ -4,25 +4,31 @@
 - Mac Homebrew
 - Go 1.8.x (`brew install go`)
 
-## Importing Locales
+## Introduction
 
-First, clone both the Focus and the L10N repositories:
+The process for importing locales in Focus is unfortunately mostly manual. It has only been partially automated. It is a bit repetitive but since it is something we do not often, this may be fine for now.
 
-```
-git clone git@github.com:mozilla-mobile/focus.git
-git clone git@github.com:mozilla-l10n/focusios-l10n.git
-```
+## Importing New Locales
 
-Go into the Focus project and run the following command for every locale that you wish to update or import for the first time:
+This is completely manual through Xcode:
 
-```
-go run import-locales.go ../focusios-l10n/XX/focus-ios.xliff
-```
+- `git clone git@github.com:mozilla-mobile/focus.git`
+- `git clone git@github.com:mozilla-l10n/focusios-l10n.git`
+- open Blockzilla.xcodeproj
+- Select the Blockzilla project. Under the *Editor* menu you should now see *Import Localizations...*
+- Select *Editor -> Import Localizations...* and pick the `focus-ios.xliff` file from the `focusios-l10n` repository that you want to import
+- Xcode will show a diff editor to show you the differences between old and new localization. Since this is a new import, you can ignore all the *No Translation* errors and just hit *Import*.
+- If you run a `git status now`, you should see that 4 `.lproj` directories have been added (in this case for `el`, Greek):
+  - Blockzilla/el.lproj/
+  - ContentBlocker/el.lproj/
+  - ScreenshotTests/el.lproj/
+  - XCUITest/el.lproj/
+- If Xcode has not already, add these to git. You should see the following new files:
+  - Blockzilla/el.lproj/InfoPlist.strings
+  - Blockzilla/el.lproj/Localizable.strings
+  - ContentBlocker/el.lproj/InfoPlist.strings
+  - ScreenshotTests/el.lproj/InfoPlist.strings
+  - XCUITest/el.lproj/InfoPlist.strings
+- Ignore the tests. But edit the `InfoPlist.strings`. You can see this file in the Xcode file navigator.
+  - Remove the first entry from the `InfoPlist.strings` file: `/* (No Commment) */ "CFBundleName" = "$(PRODUCT_NAME)";` - This gets imported incorrectly and should not be in that file.
 
-If you want to import all available locales, you can do the following:
-
-```
-./import-locales.sh # imports ../focusios-l10n/{??,???,??-??}/focus-ios.xliff
-```
-
-but that is usually not recommended, since we only ship locales that are complete and approved.
