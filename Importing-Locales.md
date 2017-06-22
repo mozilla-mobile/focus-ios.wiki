@@ -32,3 +32,6 @@ This is completely manual through Xcode:
 - Ignore the tests. But edit the `InfoPlist.strings`. You can see this file in the Xcode file navigator.
   - Remove the first entry from the `InfoPlist.strings` file: `/* (No Commment) */ "CFBundleName" = "$(PRODUCT_NAME)";` - This gets imported incorrectly and should not be in that file.
 
+Repeat this process for every new locale that you wish to import.
+
+Commit these changes with a message like `New locales: el, af`
