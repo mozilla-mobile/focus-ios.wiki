@@ -29,8 +29,9 @@ This is completely manual through Xcode:
   - ContentBlocker/el.lproj/InfoPlist.strings
   - ScreenshotTests/el.lproj/InfoPlist.strings
   - XCUITest/el.lproj/InfoPlist.strings
-- Ignore the tests. But edit the `InfoPlist.strings`. You can see this file in the Xcode file navigator.
-  - Remove the first entry from the `InfoPlist.strings` file: `/* (No Commment) */ "CFBundleName" = "$(PRODUCT_NAME)";` - This gets imported incorrectly and should not be in that file.
+- Edit the following two files:
+  - `Blockzilla/el.lproj/InfoPlist.strings`: Remove the first entry `/* (No Commment) */ "CFBundleName" = "$(PRODUCT_NAME)";` - This gets imported incorrectly and should not be in that file.
+  - `ContentBlocker/el.lproj/InfoPlist.strings`: Fully replace the contents with `/* No Strings */` and make sure there is a newline in that file.
 
 Repeat this process for every new locale that you wish to import.
 
