@@ -71,3 +71,4 @@ go run import-locales.go ../focusios-l10n/{??,???,??-??}/focus-ios.xliff
 This will try to update all locales, skipping those that are incomplete, invalid or not first imported as described above.
 
 Commit these changes with a message like `Updated locales: el, af`
+
