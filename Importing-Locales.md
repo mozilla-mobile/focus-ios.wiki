@@ -1,3 +1,5 @@
+(I fully realize that this is not ideal - The L10N tools of Xcode are not awesome. For Firefox iOS we have automated a lot of this. For Focus we are not there yet.)
+
 ## Requirements
 
 - Xcode 8.3.3
@@ -57,3 +59,7 @@ go run import-locales.go ../focusios-l10n/el/focus-ios.xliff
 ```
 
 The command will verify/validate the XLIFF file. It will refuse to import files that are incomplete or invalid. It will also refuse to import locales that are not yet part of the project. Follow the instructions above to import a new one.
+
+Repeat this process for every new locale that you wish to import.
+
+Commit these changes with a message like `Updated locales: el, af`
