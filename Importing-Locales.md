@@ -36,3 +36,24 @@ This is completely manual through Xcode:
 Repeat this process for every new locale that you wish to import.
 
 Commit these changes with a message like `New locales: el, af`
+
+
+## Updating existing locales
+
+Updating locales that are already in the project is a lot simpler fortunately.
+
+Install *Go* and one dependency that the `import-locales.go` command has:
+
+```
+brew install go
+mkdir ~/go
+go get github.com/st3fan/xliff
+```
+
+Now run the following for every locale that you want to update:
+
+```
+go run import-locales.go ../focusios-l10n/el/focus-ios.xliff
+```
+
+The command will verify/validate the XLIFF file. It will refuse to import files that are incomplete or invalid. It will also refuse to import locales that are not yet part of the project. Follow the instructions above to import a new one.
