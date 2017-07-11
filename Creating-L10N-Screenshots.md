@@ -18,3 +18,22 @@ If you want to run screenshots for just a specific locale, run the tool as follo
 ```
 ./screenshots.sh nl,af,es
 ```
+
+If no screenshots are generated, look at the log files in the screenshots directory:
+
+```
+sarentz@Risa ~/P/focus (master)> find screenshots -name \*.log
+screenshots/20170710-2118/Focus/iPhone5s/snapshot.log
+screenshots/20170710-2118/Focus/iPhone7Plus/snapshot.log
+screenshots/20170710-2118/Klar/iPhone5s/snapshot.log
+screenshots/20170710-2118/Klar/iPhone7Plus/snapshot.log
+screenshots/20170710-2120/Focus/iPhone7Plus/snapshot.log
+```
+
+Sometimes the `SnapshotHelper.swift` file is outdated. You can fix this with:
+
+```
+fastlane snapshot update
+```
+
+You can then commit `ScreenshotTests/SnapshotHelper.swift` to the repository.
