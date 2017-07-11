@@ -30,7 +30,13 @@ screenshots/20170710-2118/Klar/iPhone7Plus/snapshot.log
 screenshots/20170710-2120/Focus/iPhone7Plus/snapshot.log
 ```
 
-Sometimes the `SnapshotHelper.swift` file is outdated. You can fix this with:
+Sometimes the `SnapshotHelper.swift` file is outdated. This can be seen in the logs:
+
+```
+Your './ScreenshotTests/SnapshotHelper.swift' is outdated, please run `fastlane snapshot update`
+```
+
+You can fix this with:
 
 ```
 fastlane snapshot update
