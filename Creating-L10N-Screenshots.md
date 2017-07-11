@@ -4,6 +4,12 @@ Make sure you have the following tools installed:
 * Carthage - `brew install carthage`
 * Fastlane - `brew install ruby; gem install fastlane`
 
+Update Fastlane:
+
+```
+gem install fastlane # Do not use sudo. Instead, install ruby via brew, do not use the system Ruby
+```
+
 Run screenshots:
 
 ```
