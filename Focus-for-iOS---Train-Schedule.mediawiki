@@ -1,8 +1,8 @@
 === Train Schedule ===
 
-{| class="wikitable" style="color:#000000; background-color: #FFFFFF; padding: 10; font-size: 75%"
+{| class="wikitable" style="color:#000000; background-color: #FFFFFF; padding: 10; font-size: 65%"
 |-
-| '''Version''' || String Freeze/L10N Hand-off || Feature Complete || QA hand-off || QA & L10N App Sign-off || Submission || App Store Content Sign-off || Release || Release Themes
+| '''Version''' || '''String Freeze/L10N Hand-off''' || '''Feature Complete''' || '''QA hand-off''' || '''QA & L10N App Sign-off''' || '''Submission''' || '''App Store Content Sign-off''' || '''Release''' || '''Release Themes'''
 |-
 | || - ||	- ||	- || - || - ||  -|| -  || 
 |-
