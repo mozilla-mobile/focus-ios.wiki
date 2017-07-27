@@ -71,6 +71,8 @@ locale:        en-US
 
 These parameters are documented at [http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html](http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html).
 
+You can find the full list of Event Pings sent by Focus [here](https://github.com/mozilla-mobile/focus-ios/blob/master/Blockzilla/TelemetryIntegration.swift).
+
 #### Response
 
 If the ping was received successfully, the server responds with an HTTP `200` status code.
