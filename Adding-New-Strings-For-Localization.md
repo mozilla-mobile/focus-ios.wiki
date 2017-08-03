@@ -1,6 +1,6 @@
 The process for adding new strings for localization in Focus is fairly straightforward.
 
-1. [Import the Locales ](https://github.com/mozilla-mobile/focus-ios/wiki/Importing-Locales#importing-new-locales) into your project, per  .
+1. [Import the Locales ](https://github.com/mozilla-mobile/focus-ios/wiki/Importing-Locales#importing-new-locales) into your project.
 
 2. Add new strings in UIConstants ([example](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e128173a576ba7049beb6f4c45185e5919)).
 
