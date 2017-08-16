@@ -9,7 +9,7 @@
 
 ## Setup
 
-* `git clone git@github.com:mozilla-mobile/focus.git`
+* `git clone git@github.com:mozilla-mobile/focus-ios.git`
 * `cd focus`
 * `./checkout.sh`
 * Edit `Adjust-Focus.plist` and put in the AppToken (ask Stefan)
