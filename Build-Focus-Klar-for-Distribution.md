@@ -10,7 +10,7 @@
 ## Setup
 
 * `git clone git@github.com:mozilla-mobile/focus-ios.git`
-* `cd focus`
+* `cd focus-ios`
 * `./checkout.sh`
 * Edit `Adjust-Focus.plist` and put in the AppToken (ask Stefan)
 * Check the `Info.plist` and make sure the `CFBundleShortVersionString` (3.x) and `CFBundleVersion` are good (usually for a new release, we leave the `CFBundleVersion` set to `1` and just increment the `CFBundleShortVersionString`).
