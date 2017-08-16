@@ -9,11 +9,13 @@
 
 ## Setup
 
+* Branch / tag the release on github (very handy if the version has bugs)
 * `git clone git@github.com:mozilla-mobile/focus-ios.git`
 * `cd focus-ios`
-* `./checkout.sh`
+* Git checkout the branch / tag for the release.
 * Edit `Adjust-Focus.plist` and put in the AppToken (ask Stefan)
-* Check the `Info.plist` and make sure the `CFBundleShortVersionString` (3.x) and `CFBundleVersion` are good (usually for a new release, we leave the `CFBundleVersion` set to `1` and just increment the `CFBundleShortVersionString`).
+* `./checkout.sh`
+* Check the `Info.plist` (for Blockzilla, ContentBlocker and the ShareExtension) and make sure the `CFBundleShortVersionString` (3.x) and `CFBundleVersion` are good (usually for a new release, we leave the `CFBundleVersion` set to `1` and just increment the `CFBundleShortVersionString`).
 
 ## Building Focus
 
