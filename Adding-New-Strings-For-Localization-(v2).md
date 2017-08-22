@@ -2,7 +2,9 @@
 
 Update [UIConstants](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e128173a576ba7049beb6f4c45185e5919) with strings found with the [`strings-approved`](https://github.com/mozilla-mobile/focus-ios/issues?q=is%3Aissue+is%3Aopen+label%3Astrings-approved) label.
 
-*Note: Be sure to make sure set the appropriate [version number](https://github.com/mozilla-mobile/focus-ios/pull/329/commits/e6158a0be6dc9aa16452e7d6a726c98722adeaf2)*
+Notes: 
+* Make sure to set the appropriate [version number](https://github.com/mozilla-mobile/focus-ios/pull/329/commits/e6158a0be6dc9aa16452e7d6a726c98722adeaf2).
+* Check localization comments, making sure they explain what is going to replace placeholders if the string contains any.
 
 # Exporting strings for l10n
 
@@ -12,17 +14,21 @@ Update [UIConstants](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e1
 | `virtualenv` is installed on your system. Instructions: [here]( https://github.com/mozilla-mobile/firefox-ios-build-tools#setup) |
 | Your PR  has been approved and you are working from `master` |
 | The app version number is correct |
-| You have a fork of [focusios-l10n](http://github.com/mozilla-l10n/focusios-l10n) |
 
 ---
 
-
-1. From within the `focus-ios` directory run: `../firefox-ios-build-tools/scripts/export-locales-focus.sh`
-> This will clone [focusios-l10n](http://github.com/mozilla-l10n/focusios-l10n), create a new branch and export every locale.
+ 1. From within the `focus-ios` directory run: `../firefox-ios-build-tools/scripts/export-locales-focus.sh`
  2. `cd focusios-l10n`
  3. `git remote add <your username> git@github.com:<your username>/focusios-l10n.git`
  4. `git push <your username> <branch name>`
- 5. Create a PR of your l10n changes and submit it to @flod and @delphine for review.
+ 5. Create a PR of your l10n changes and submit it to @flod and @delphine for review
+
+The first step will automatically:
+* Clone [focusios-l10n](http://github.com/mozilla-l10n/focusios-l10n) inside the folder.
+* Extract the `en` language using `xcodebuild` and copying the resulting XLIFF file over the existing `en-US` folder.
+* Update all other locales, setting the right `target-language` attribute to `file` elements.
+* Update the `templates` folder.
+* Create a new branch and export every locale in a distinct commit.
 
 # What the PR should look like ([example](https://github.com/mozilla-l10n/focusios-l10n/pull/15))
 
