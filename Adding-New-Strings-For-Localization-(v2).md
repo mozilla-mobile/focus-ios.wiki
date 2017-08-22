@@ -21,7 +21,7 @@ Update [UIConstants](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e1
 > This will clone [focusios-l10n](http://github.com/mozilla-l10n/focusios-l10n), create a new branch and export every locale.
  2. `cd focusios-l10n`
  3. `git remote add <your username> git@github.com:<your username>/focusios-l10n.git`
- 4. `git push <your username> <branchname>`
+ 4. `git push <your username> <branch name>`
  5. Create a PR of your l10n changes and submit it to @flod and @delphine for review.
 
 # What the PR should look like ([example](https://github.com/mozilla-l10n/focusios-l10n/pull/15))
