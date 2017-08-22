@@ -24,7 +24,7 @@ Update [UIConstants](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e1
  4. `git push <your username> <branchname>`
  5. Create a PR of your l10n changes and submit it to @flod and @delphine for review.
 
-# What the PR should look like
+# What the PR should look like ([example](https://github.com/mozilla-l10n/focusios-l10n/pull/15))
 
 * Separate per locale commits, so you can actually browse the PR and each locale's diff without looking at all other languages.
 * File elements inside XLIFF have target-language set properly for each locale (requires mapping).
