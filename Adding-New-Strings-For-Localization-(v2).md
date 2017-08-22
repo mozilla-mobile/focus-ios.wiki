@@ -1,0 +1,35 @@
+# Adding new Strings
+
+Update [UIConstants](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e128173a576ba7049beb6f4c45185e5919) with strings found with the [`strings-approved`](https://github.com/mozilla-mobile/focus-ios/issues?q=is%3Aissue+is%3Aopen+label%3Astrings-approved) label.
+
+*Note: Be sure to make sure set the appropriate [version number](https://github.com/mozilla-mobile/focus-ios/pull/329/commits/e6158a0be6dc9aa16452e7d6a726c98722adeaf2)*
+
+# Exporting strings for l10n
+
+| Prerequisites |
+| ----------------------------------------------------------------------------------- |
+| You have [firefox-ios-build-tools]( https://github.com/mozilla-mobile/firefox-ios-build-tools) cloned to the same folder as [focus-iOS](https://github.com/mozilla-mobile/focus-ios) |
+| `virtualenv` is installed on your system. Instructions: [here]( https://github.com/mozilla-mobile/firefox-ios-build-tools#setup) |
+| Your PR  has been approved and you are working from `master` |
+| The app version number is correct |
+| You have a fork of (focusios-l10n([http://github.com/mozilla-l10n/focusios-l10n] |
+
+---
+
+
+1. From within the `focus-ios` directory run: `../firefox-ios-build-tools/scripts/export-locales-focus.sh`
+> This will clone [focusios-l10n](http://github.com/mozilla-l10n/focusios-l10n), create a new branch and export every locale.
+ 2. `cd focusios-l10n`
+ 3. `git remote add <your username> git@github.com:<your username>/focusios-l10n.git`
+ 4. `git push <your username> <branchname>`
+ 5. Create a PR of your l10n changes and submit it to @flod and @delphine for review.
+
+# What the PR should look like
+
+* Separate per locale commits, so you can actually browse the PR and each locale's diff without looking at all other languages.
+* File elements inside XLIFF have target-language set properly for each locale (requires mapping).
+* The en-US file contains translations for the en language.
+* Templates is a clean file (without translations and target-languages attributes.
+
+
+
