@@ -14,6 +14,7 @@ Notes:
 | `virtualenv` is installed on your system. Instructions: [here]( https://github.com/mozilla-mobile/firefox-ios-build-tools#setup) |
 | Your PR  has been approved and you are working from `master` |
 | The app version number is correct |
+| You have a fork of [focusios-l10n](http://github.com/mozilla-l10n/focusios-l10n) |
 
 ---
 
