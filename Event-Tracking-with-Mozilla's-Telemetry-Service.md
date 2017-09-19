@@ -40,7 +40,7 @@ created:            2017-06-09
 arch:               arm64
 ```
 
-These parameters are documented at [https://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/data/core-ping.html](https://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/data/core-ping.html).
+These parameters are documented at [https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/core-ping.html](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/core-ping.html).
 
 #### Response
 
@@ -69,7 +69,7 @@ events:
 locale:        en-US
 ```
 
-These parameters are documented at [http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html](http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html).
+These parameters are documented at [https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/collection/events.html](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/collection/events.html).
 
 You can find the full list of Event Pings sent by Focus [here](https://github.com/mozilla-mobile/focus-ios/blob/master/Blockzilla/TelemetryIntegration.swift).
 
