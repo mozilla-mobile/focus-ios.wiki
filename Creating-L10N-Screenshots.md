@@ -1,6 +1,6 @@
 Make sure you have the following tools installed:
 
-* Xcode 8.3.3
+* Xcode 9
 * Carthage - `brew install carthage`
 * Fastlane - `brew install ruby; gem install fastlane`
 
