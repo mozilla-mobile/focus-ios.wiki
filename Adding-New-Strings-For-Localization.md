@@ -6,6 +6,7 @@ Notes:
 * Make sure to set the appropriate [version number](https://github.com/mozilla-mobile/focus-ios/pull/329/commits/e6158a0be6dc9aa16452e7d6a726c98722adeaf2). (If the last version bump was ~14 days ago, bump the version number by one dot-release. If you're still confused, ask @sdaswani or another Focus developer.)
 * Check localization comments, making sure they explain what is going to replace placeholders if the string contains any.
 * Remove the 'strings-approved' label once the strings have been added.
+* Open a PR for the issue "Strings for [release-codename]" (open the issue if it doesn't already exist)
 
 # Exporting strings for l10n
 
