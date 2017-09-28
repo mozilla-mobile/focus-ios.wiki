@@ -5,7 +5,7 @@ Update [UIConstants](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e1
 Notes: 
 * Make sure to set the appropriate [version number](https://github.com/mozilla-mobile/focus-ios/pull/329/commits/e6158a0be6dc9aa16452e7d6a726c98722adeaf2).
 * Check localization comments, making sure they explain what is going to replace placeholders if the string contains any.
-* Remove the strings-approved label once the strings have been added.
+* Remove the 'strings-approved' label once the strings have been added.
 
 # Exporting strings for l10n
 
