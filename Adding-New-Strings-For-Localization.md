@@ -12,7 +12,7 @@ Notes:
 
 | Prerequisites |
 | ----------------------------------------------------------------------------------- |
-| You have [firefox-ios-build-tools]( https://github.com/mozilla-mobile/firefox-ios-build-tools) cloned into the same directory that has [focus-iOS](https://github.com/mozilla-mobile/focus-ios) (i.e., they are at the same level) |
+| You have [firefox-ios-build-tools]( https://github.com/mozilla-mobile/firefox-ios-build-tools) cloned into the same directory that has [focus-iOS](https://github.com/mozilla-mobile/focus-ios) (i.e., they are at the same level), and have all the dependencies installed from the README |
 | `virtualenv` is installed on your system. Instructions: [here]( https://github.com/mozilla-mobile/firefox-ios-build-tools#setup) |
 | Your PR  has been approved and you are working from `master` |
 | The app version number is correct |
