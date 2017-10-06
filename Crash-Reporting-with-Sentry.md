@@ -1,6 +1,6 @@
-> **If there is anything in this document that is not clear, is incorrect, or that requires more detail, please file a request through a [Github](https://github.com/mozilla-mobile/firefox-ios/issues) or [Bugzilla](https://bugzilla.mozilla.org/enter_bug.cgi?product=Firefox+for+iOS&component=General).**
+> **If there is anything in this document that is not clear, is incorrect, or that requires more detail, please file a request through a [Github](https://github.com/mozilla-mobile/focus-ios/issues)**
 
-Firefox for iOS uses [Sentry](https://sentry.io) for crash and exception reporting. This kind of reporting gives Mozilla invaluable insight as to why Firefox for iOS crashes or incorrectly behaves. It is one of the key methods we use to improve the product in terms of stability.
+Firefox Focus for iOS uses [Sentry](https://sentry.io) for crash and exception reporting. This kind of reporting gives Mozilla invaluable insight as to why Firefox Focus for iOS crashes or incorrectly behaves. It is one of the key methods we use to improve the product in terms of stability.
 
 This page explains how Sentry works, how the various parts interact and what kind of data it sends back to Mozilla.
 
@@ -38,6 +38,8 @@ type: "device"
 ### Application Information
 
 Sentry collects basic information about Firefox Focus for iOS. The `device_app_hash` is a Sentry generated identifier that allows it to group crash reports for a specific client. This identifier is unique to Sentry and is useless outside of Sentry. It cannot be used to correlate a specific user to a crash. It is also not related to any identifiers that Firefox Focus for iOS uses internally.
+
+*The following Sentry report examples are taken from Firefox for iOS*
 
 ```
 executable_path: "/var/containers/Bundle/Application/07A66DB3-33D8-4C98-ABE6-AE3571A0189C/Client.app/Client",
