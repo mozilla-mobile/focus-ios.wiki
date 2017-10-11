@@ -1,6 +1,6 @@
 # Adding new Strings
 
-Update [UIConstants](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e128173a576ba7049beb6f4c45185e5919) with strings found with the [`strings-approved`](https://github.com/mozilla-mobile/focus-ios/issues?q=is%3Aissue+is%3Aopen+label%3Astrings-approved) label.
+Update [UIConstants](https://github.com/mozilla-mobile/focus-ios/commit/2e80b9e128173a576ba7049beb6f4c45185e5919) with strings found with the [`strings-approved`](https://github.com/mozilla-mobile/focus-ios/issues?q=is%3Aissue+is%3Aopen+label%3Astrings-approved) label *for the current milestone*.
 
 Notes: 
 * Make sure to set the appropriate [version number](https://github.com/mozilla-mobile/focus-ios/pull/329/commits/e6158a0be6dc9aa16452e7d6a726c98722adeaf2). (If the last version bump was ~14 days ago, bump the version number by one dot-release. If you're still confused, ask @sdaswani or another Focus developer.)
