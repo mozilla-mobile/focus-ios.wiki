@@ -22,34 +22,35 @@ A typical Sentry crash report contains three categories of data: device, applica
 
 Sentry collects basic information about the device the application is running on. Both static (device type) and dynamic (memory in use, boot time).
 
+Example:
 ```
-model_id: "J82AP",
-family: "iOS",
-arch: "arm64",
-storage_size: 31989477376,
-free_memory: 206585856,
-memory_size: 2084569088,
-boot_time: "2017-07-22T20:24:34Z",
-model: "iPad5,4",
-usable_memory: 1860943872,
-type: "device"
+"model_id": "simulator",
+"family": "iOS",
+"arch": "x86",
+"storage_size": 250140434432,
+"free_memory": 87408640,
+"memory_size": 8589934592,
+"boot_time": "2017-10-07T22:07:14Z",
+"model": "iPhone8,4",
+"usable_memory": 6127521792,
+"type": "device"
 ```
 
 ### Application Information
 
 Sentry collects basic information about Firefox Focus for iOS. The `device_app_hash` is a Sentry generated identifier that allows it to group crash reports for a specific client. This identifier is unique to Sentry and is useless outside of Sentry. It cannot be used to correlate a specific user to a crash. It is also not related to any identifiers that Firefox Focus for iOS uses internally.
 
-*The following Sentry report examples are taken from Firefox for iOS*
-
+Example:
 ```
-executable_path: "/var/containers/Bundle/Application/07A66DB3-33D8-4C98-ABE6-AE3571A0189C/Client.app/Client",
-app_identifier: "org.mozilla.ios.Firefox",
-device_app_hash: "971aee19c94f2ec9b35518973bd306020745cabb",
-build_type: "app store",
-app_start_time: "2017-07-25T13:57:23Z",
-app_version: "8.0",
-type: "app",
-app_build: "4558"
+"app_identifier": "org.mozilla.ios.Focus",
+"app_name": "Firefox Focus",
+"device_app_hash": "f6b338df9308a9c36658d5a07a1b37ce0a43e338",
+"executable_path": "/Users/stefan/Library/Developer/CoreSimulator/Devices/54FF4D59-1B27-4A59-9B32-95ACED42A96F/data/Containers/Bundle/Application/86981850-4155-47E2-9CB5-A83D157E47D7/Firefox Focus.app/Firefox Focus",
+"app_build": "1",
+"app_start_time": "2017-10-13T13:59:47Z",
+"app_version": "3.10",
+"type": "app",
+"build_type": "simulator"
 ```
 
 ### Crash Information
@@ -70,93 +71,72 @@ NSInternalInconsistencyException - fatalApplication threw exception NSInternalIn
 attempt to delete item 1 from section 0 which only contains 1 items before the update
 ```
 
-Example of a Firefox generated message:
+Example of a Firefox Focus generated message:
 
 ```
-BEGIN EXCLUSIVE failed. Error code: 0, Error Domain=mozilla Code=0 "Non-open connection;
-can't execute change." UserInfo={NSLocalizedDescription=Non-open connection; can't execute change.}
+"EXC_BAD_INSTRUCTION crash | respondsToSelector: _T013Firefox_Focus17SentryIntegrationC5crashyyF"
 ```
 
 #### Images
 
-Every crash report contains a list of *libraries* and *frameworks* that the application links against. These include: Frameworks written by the Firefox for iOS team, Third-Party frameworks that we *link against* and finally *system frameworks*.
+Every crash report contains a list of *libraries* and *frameworks* that the application links against. These include: Frameworks written by the Firefox Focus for iOS team, Third-Party frameworks that we *link against* and finally *system frameworks*.
 
 The `UUID` fields in these image descriptions are the same for every copy of Firefox Focus for iOS and are not connected to a specific installation, device or user.
 
+Example:
 ```
-cpu_subtype: 0,
-name: "/var/containers/Bundle/Application/07A66DB3-33D8-4C98-ABE6-AE3571A0189C/Client.app/Client",
-revision_version: 0,
-major_version: 0,
-image_vmaddr: "0x100000000",
-image_addr: "0x100060000",
-minor_version: 0,
-cpu_type: 16777228,
-image_size: 3571712,
-type: "apple",
-uuid: "D16EC59F-2361-3621-A62F-AB41F5F0F869"
-```
-
-```
-cpu_subtype: 0,
-name: "/System/Library/Frameworks/Accelerate.framework/Frameworks/vImage.framework/vImage",
-revision_version: 0,
-major_version: 331,
-image_vmaddr: "0x1826db000",
-image_addr: "0x18f347000",
-minor_version: 5,
-cpu_type: 16777228,
-image_size: 2732032,
-type: "apple",
-uuid: "1F670947-59DE-3818-9883-0A3692EDFF0F"
+"cpu_subtype": 3,
+"name": "/Users/stefan/Library/Developer/CoreSimulator/Devices/54FF4D59-1B27-4A59-9B32-95ACED42A96F/data/Containers/Bundle/Application/86981850-4155-47E2-9CB5-A83D157E47D7/Firefox Focus.app/Firefox Focus",
+"revision_version": 0,
+"major_version": 0,
+"image_vmaddr": "0x100000000",
+"image_addr": "0x10b45e000",
+"minor_version": 0,
+"cpu_type": 16777223,
+"image_size": 1191936,
+"type": "apple",
+"uuid": "F89DC09D-E3B0-30AB-AD5E-558C3DC50A78"
 ```
 
 #### Stack trace
 
-Every crash report contains a *stack trace*, which shows what functions in the Firefox for iOS code led to this crash. It includes names of iOS system functions and Firefox for iOS functions.
+Every crash report contains a *stack trace*, which shows what functions in the Firefox Focus for iOS code led to this crash. It includes names of iOS system functions and Firefox Focus for iOS functions.
 
 ```
-0   CoreFoundation                  0x30f7ccfe0         __exceptionPreprocess
-1   libobjc.A.dylib                 0x30cdb4538         objc_exception_throw
-2   CoreFoundation                  0x30f7cceb4         +[NSException raise:format:arguments:]
-3   Foundation                      0x310d7a720         -[NSAssertionHandler handleFailureInMethod:object:file:lineNumber:description:]
-4   UIKit                           0x31c446d24         -[UICollectionView _endItemAnimationsWithInvalidationContext:tentativelyForReordering:animator:]
-5   UIKit                           0x31bd09f1c         -[UICollectionView _updateRowsAtIndexPaths:updateAction:]
-6   Client                          0x2000c9e9c         specialized TopTabsViewController.((reloadData in _3434E9307FC2B0225EF0EAC66FE81010)() -> ()).(closure #1) (TopTabsViewController.swift:454)
-7   Client                          0x2000c5304         [inlined] TopTabsViewController.((reloadData in _3434E9307FC2B0225EF0EAC66FE81010)() -> ()).(closure #1)
-8   Client                          0x2000c5304         partial apply for TopTabsViewController.((reloadData in _3434E9307FC2B0225EF0EAC66FE81010)() -> ()).(closure #1)
-9   UIKit                           0x31bb733dc         +[UIView(UIViewAnimationWithBlocks) _setupAnimationWithDuration:delay:view:options:factory:animations:start:animationStateGenerator:completion:]
-10  UIKit                           0x31bcb7a24         +[UIView(UIViewAnimationWithBlocks) animateWithDuration:animations:completion:]
-11  Client                          0x2000c0150         TopTabsViewController.(reloadData in _3434E9307FC2B0225EF0EAC66FE81010)() -> () (TopTabsViewController.swift:463)
-12  Client                          0x2000c2e60         [inlined] TopTabsViewController.tabManager(TabManager, didSelectedTabChange : Tab?, previous : Tab?) -> ()
-13  Client                          0x2000c2e60         @objc TopTabsViewController.tabManager(TabManager, didSelectedTabChange : Tab?, previous : Tab?) -> ()
-14  Client                          0x2000c3084         [inlined] dynamic TopTabsViewController.tabManager(TabManager, didSelectedTabChange : Tab?, previous : Tab?) -> ()
-15  Client                          0x2000c3084         protocol witness for TabManagerDelegate.tabManager(TabManager, didSelectedTabChange : Tab?, previous : Tab?) -> () in conformance TopTabsViewController (TopTabsViewController.swift:497)
-16  Client                          0x20025945c         [inlined] specialized TabManager.(selectTab(Tab?, previous : Tab?) -> ()).(closure #1) (TabManager.swift:192)
-17  Client                          0x20025945c         [inlined] TabManager.(selectTab(Tab?, previous : Tab?) -> ()).(closure #1) (TabManager.swift:192)
-18  Client                          0x20025945c         [inlined] thunk
-19  Client                          0x20025945c         [inlined] specialized Sequence.forEach((A.Iterator.Element) throws -> ()) throws -> ()
-20  Client                          0x20025945c         specialized TabManager.selectTab(Tab?, previous : Tab?) -> () (TabManager.swift:192)
-21  Client                          0x2000c1970         [inlined] TabManager.selectTab(Tab?, previous : Tab?) -> ()
-22  Client                          0x2000c1970         TopTabsViewController.togglePrivateModeTapped() -> () (TopTabsViewController.swift:215)
-23  Client                          0x2000c1a40         @objc TopTabsViewController.togglePrivateModeTapped() -> ()
-24  UIKit                           0x31bb73010         -[UIApplication sendAction:to:from:forEvent:]
-25  UIKit                           0x31bb72f90         -[UIControl sendAction:to:forEvent:]
-26  UIKit                           0x31bb5d504         -[UIControl _sendActionsForEvents:withEvent:]
-27  UIKit                           0x31bb72874         -[UIControl touchesEnded:withEvent:]
-28  UIKit                           0x31bb72390         -[UIWindow _sendTouchesForEvent:]
-29  UIKit                           0x31bb6d728         -[UIWindow sendEvent:]
-30  UIKit                           0x31bb3e33c         -[UIApplication sendEvent:]
-31  UIKit                           0x31c338014         __dispatchPreprocessedEventFromEventQueue
-32  UIKit                           0x31c332770         __handleEventQueue
-33  UIKit                           0x31c332b9c         __handleHIDEventFetcherDrain
-34  CoreFoundation                  0x30f77b42c         __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__
-35  CoreFoundation                  0x30f77ad04         __CFRunLoopDoSources0
-36  CoreFoundation                  0x30f7789a8         __CFRunLoopRun
-37  CoreFoundation                  0x30f6a8da4         CFRunLoopRunSpecific
-38  GraphicsServices                0x312b78074         GSEventRunModal
-39  UIKit                           0x31bba3058         UIApplicationMain
-40  Client                          0x2000695dc         main (main.swift:16)
-41  libdyld.dylib                   0x30d6ca59c         start
+0   Sentry                          0x10b7ccd04         -[SentryClient crash]
+1   Firefox Focus                   0x20b52a2da         _T013Firefox_Focus17SentryIntegrationC5crashyyF
+2   Firefox Focus                   0x20b4b909c         _T013Firefox_Focus11AppDelegateC11applicationSbSo13UIApplicationC_s10DictionaryVySC0F16LaunchOptionsKeyVypGSg022didFinishLaunchingWithI0tF
+3   Firefox Focus                   0x20b4bad5a         _T013Firefox_Focus11AppDelegateC11applicationSbSo13UIApplicationC_s10DictionaryVySC0F16LaunchOptionsKeyVypGSg022didFinishLaunchingWithI0tFTo
+4   UIKit                           0x10e32c35a         -[UIApplication _handleDelegateCallbacksWithOptions:isSuspended:restoreState:]
+5   UIKit                           0x10e32ddb7         -[UIApplication _callInitializationDelegatesForMainScene:transitionContext:]
+6   UIKit                           0x10e333245         -[UIApplication _runWithMainScene:transitionContext:completion:]
+7   UIKit                           0x10e6eec6c         __111-[__UICanvasLifecycleMonitor_Compatability _scheduleFirstCommitForScene:transition:firstActivation:completion:]_block_invoke
+8   UIKit                           0x10eabc3ef         +[_UICanvas _enqueuePostSettingUpdateTransactionBlock:]
+9   UIKit                           0x10e6ee865         -[__UICanvasLifecycleMonitor_Compatability _scheduleFirstCommitForScene:transition:firstActivation:completion:]
+10  UIKit                           0x10e6ef0c3         -[__UICanvasLifecycleMonitor_Compatability activateEventsOnly:withContext:completion:]
+11  UIKit                           0x10f04cc11         __82-[_UIApplicationCanvas _transitionLifecycleStateWithTransitionContext:completion:]_block_invoke
+12  UIKit                           0x10f04caca         -[_UIApplicationCanvas _transitionLifecycleStateWithTransitionContext:completion:]
+13  UIKit                           0x10ed3ab9c         __125-[_UICanvasLifecycleSettingsDiffAction performActionsForCanvas:withUpdatedScene:settingsDiff:fromSettings:transitionContext:]_block_invoke
+14  UIKit                           0x10ef35c3e         _performActionsWithDelayForTransitionContext
+15  UIKit                           0x10ed3a998         -[_UICanvasLifecycleSettingsDiffAction performActionsForCanvas:withUpdatedScene:settingsDiff:fromSettings:transitionContext:]
+16  UIKit                           0x10eabba4c         -[_UICanvas scene:didUpdateWithDiff:transitionContext:completion:]
+17  UIKit                           0x10e331ac6         -[UIApplication workspace:didCreateScene:withTransitionContext:completion:]
+18  UIKit                           0x10e8fa523         -[UIApplicationSceneClientAgent scene:didInitializeWithEvent:completion:]
+19  FrontBoardServices              0x1135cf158         -[FBSSceneImpl _didCreateWithTransitionContext:completion:]
+20  FrontBoardServices              0x1135d7c4d         __56-[FBSWorkspace client:handleCreateScene:withCompletion:]_block_invoke_2
+21  libdispatch.dylib               0x11194e2b5         _dispatch_client_callout
+22  libdispatch.dylib               0x111953565         _dispatch_block_invoke_direct
+23  FrontBoardServices              0x113603672         __FBSSERIALQUEUE_IS_CALLING_OUT_TO_A_BLOCK__
+24  FrontBoardServices              0x113603328         -[FBSSerialQueue _performNext]
+25  FrontBoardServices              0x113603897         -[FBSSerialQueue _performNextFromRunLoopSource]
+26  CoreFoundation                  0x10d38a2b1         __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__
+27  CoreFoundation                  0x10d429d31         __CFRunLoopDoSource0
+28  CoreFoundation                  0x10d36ec19         __CFRunLoopDoSources0
+29  CoreFoundation                  0x10d36e1ff         __CFRunLoopRun
+30  CoreFoundation                  0x10d36da89         CFRunLoopRunSpecific
+31  GraphicsServices                0x113ef69c6         GSEventRunModal
+32  UIKit                           0x10e334d30         UIApplicationMain
+33  Firefox Focus                   0x20b4c0747         main
+34  libdyld.dylib                   0x1119c2d81         start
 ```
 
