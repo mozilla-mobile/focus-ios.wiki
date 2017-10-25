@@ -10,3 +10,7 @@
 ## Communication
 * Send an email to our public Firefox Focus mailing list: firefox-focus-public@mozilla.com
 * Send an email to our internal Firefox Focus mailing list (mozilla.com email required): firefox-focus@mozilla.com
+
+## Engineering Lists
+* [P1 Issues](https://github.com/mozilla-mobile/focus-ios/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP1%20NOT%20ux%20in%3Atitle) - In progress, current release
+* [P2 Issues](https://github.com/mozilla-mobile/focus-ios/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20NOT%20ux%20in%3Atitle) - Prioritized list of what to do next
