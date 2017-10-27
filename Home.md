@@ -13,4 +13,8 @@
 
 ## Engineering Lists
 * [P1 Issues](https://github.com/mozilla-mobile/focus-ios/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP1%20NOT%20ux%20in%3Atitle) - In progress, current release
-* [P2 Issues](https://github.com/mozilla-mobile/focus-ios/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20NOT%20ux%20in%3Atitle) - Prioritized list of what to do next
+* [P2 Issues](https://github.com/mozilla-mobile/focus-ios/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20NOT%20ux%20in%3Atitle) - Prioritized list of what's in this release
+
+## UX Lists
+* [P1 Issues](https://github.com/mozilla-mobile/focus-ios/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP1%20ux%20in%3Atitle%20) - In progress, current release
+* [P2 Issues](https://github.com/mozilla-mobile/focus-ios/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20ux%20in%3Atitle%20) - Prioritized list of what's in this release
