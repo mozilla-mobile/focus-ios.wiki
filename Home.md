@@ -4,7 +4,7 @@
 
 [Event Tracking with Mozilla's Telemetry Service](https://github.com/mozilla-mobile/focus/wiki/Event-Tracking-with-Mozilla's-Telemetry-Service)
 
-[Release schedule 2017](https://wiki.mozilla.org/Mobile/Focus/iOS/Train_Schedule)
+[Release schedule 2018](https://wiki.mozilla.org/Mobile/Focus/iOS/Train_Schedule)
 
 
 ## Communication
