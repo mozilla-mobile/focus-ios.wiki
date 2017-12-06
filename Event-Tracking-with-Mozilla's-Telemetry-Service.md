@@ -95,7 +95,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | URL entered                            | action   | type_url              | search_bar      |               |            |
 | Paste and Go                           | action   | click                 | paste_and_go    |               |            |
 | Search hint clicked ("Search for ..")  | action   | select_query          | search_bar      |               |            |
-| Focus opened from extension            | action   | open                  | app             | extension     |            |
+| Focus opened from extension            | action   | opened_from_extension | app             |               |            |
 | User opened external link from Focus   | action   | open                  | request_handler | external link |            |
 | User cancelled opening external link   | action   | cancel                | request_handler | external link |            |
 | User clicked a new link on webpage     | action   | click                 | website_link    |               |            |
@@ -110,7 +110,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Share Sheet
 
-| Event                                       | category | method   | object          | value        | extras  |
+| Event                                       | category | method   | object          | value        | extras   |
 |---------------------------------------------|----------|----------|-----------------|--------------|----------|
 | Open with Firefox                           | action   | open     | menu            | firefox      |          |
 | Open with Safari                            | action   | open     | menu            | default      |          |
