@@ -140,8 +140,8 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Showing a first run page                    | action     | show         | new_onboarding       | `page`*      |
 | Skip button pressed                         | action     | click        | new_onboarding       | skip         |
 | Finish button pressed                       | action     | click        | new_onboarding       | finish       |
-| Show previous first run                     | first_run  | coin_flip    | previous_first_run   |              |
-| Show new onboarding experience              | first_run  | coin_flip    | new_onboarding       |              |
+| Show previous first run                     | action     | coin_flip    | previous_first_run   |              |
+| Show new onboarding experience              | action     | coin_flip    | ios_onboarding_v1    |              |
 
 (*) Page numbers start at 0.
 
