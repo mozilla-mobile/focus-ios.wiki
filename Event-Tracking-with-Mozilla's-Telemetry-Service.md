@@ -101,9 +101,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | User clicked a new link on webpage     | action   | click                 | website_link    |               |            |
 | Autofill popup is shown                | action   | show                  | autofill        |               |            |
 | Autofill performed                     | action   | click                 | autofill        |               |            |
-| Submitted with autocompleted URL       | action   | click                 | autofill        |               ||
-|
-| Autofill performed                     | action   | click                 | autofill        |               |            |
 | Submitted with autocompleted URL       | action   | click                 | autofill        |               |
 |
 
