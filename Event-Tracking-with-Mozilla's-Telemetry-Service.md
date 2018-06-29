@@ -129,12 +129,9 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 |--------------------------------|----------|-----------|-------------------------|-------|--------------------------
 | Setting changed                | action   | change    | setting                 | <key> | `{ "to": <value> }`  |
 | Opened settings                | action   | click     | settings_button         |       |                      |
-| Removed custom Domain          | action   | removed   | custom_domain           |       |                      |
-| Reordered custom Domain        | action   | reordered | custom_domain           |       |                      |
-| Changed custom Domain          | action   | change    | custom_domain           |       |                      |
-| Custom autocomplete URL added          | action   | change                |custom_domain    |               |
-| Custom autocomplete URL removed        | action   | removed               | custom_domain   |               |
-| Custom autocomplete URL reordered      | action   | reordered             | custom_domain   |               |
+| Custom autocomplete URL removed | action   | removed   | custom_domain           |       |                     |
+| Custom autocomplete URL added   | action   | change                |custom_domain    |               |
+| Custom autocomplete URL reordered | action   | reordered           | custom_domain   |               |
 
 ### Tracking Protection
 
