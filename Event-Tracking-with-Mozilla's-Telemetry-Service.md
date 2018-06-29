@@ -101,6 +101,12 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | User clicked a new link on webpage     | action   | click                 | website_link    |               |            |
 | Autofill popup is shown                | action   | show                  | autofill        |               |            |
 | Autofill performed                     | action   | click                 | autofill        |               |            |
+| Request desktop from long press on reload or action sheet               | action   | click                  | request_desktop   
+| Find in page bar opened                    | action   | open                 | find_in_page_bar   |  
+| Find next in page                   | action   | click                 | find_next_button| 
+| Find previous in page                   | action   | click                 | find_previous_button  | 
+| Find in page bar closed                   | action   | close                 | find_in_page_bar  | 
+| Quick add custom domain tapped                   | action   | click                 | quick_add_custom_domain_button  | 
 
 ### Erasing session
 
