@@ -103,6 +103,9 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Autofill performed                     | action   | click                 | autofill        |               |            |
 | Submitted with autocompleted URL       | action   | click                 | autofill        |               |
 |
+| Request desktop from long press        | action   | click                 | request_desktop |               |            |
+| Find in page bar opened                | action   | open                  | find_in_page_bar|               |
+
 
 ### Erasing session
 
