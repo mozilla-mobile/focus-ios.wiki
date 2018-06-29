@@ -88,7 +88,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Start session (App is in the foreground) | action   | foreground | app    |        |
 | Stop session (App is in the background)  | action   | background | app    |        |
 
-### Browsing
 
 | Event                                  | category | method                | object          | value         | extras     |
 |----------------------------------------|----------|-----------------------|-----------------|---------------|------------|
@@ -108,6 +107,8 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Find previous in page                  | action   | click                 | find_previous_buttom|           |            |
 | Find in page bar closed                | action   | close                 | find_in_page_bar|               |            |
 | Quick add custom domain tapped         | action   | click                 | quick_add_custom_domain_button  |            |
+| Drag from URL bar to another app       | action   | drag                  | search_bar      |               |            |
+| Drop a URL onto URL bar                | action   | drop                  | search_bar      |               |            |
 
 ### Erasing session
 
