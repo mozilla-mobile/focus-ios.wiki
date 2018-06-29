@@ -102,7 +102,10 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Autofill popup is shown                | action   | show                  | autofill        |               |            |
 | Autofill performed                     | action   | click                 | autofill        |               |            |
 | Submitted with autocompleted URL       | action   | click                 | autofill        |               |
-
+|
+| Drag from URL bar to another app                  | action   | drag                 | search bar  | 
+|
+| Drop a URL from another source onto the URL bar                  | action   | drop                 | search bar  | 
 
 ### Erasing session
 
