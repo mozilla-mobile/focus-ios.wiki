@@ -106,7 +106,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Drag from URL bar to another app       | action   | drag                  | search bar      |               |
 |
 | Drop a URL onto the URL bar            | action   | drop                  | search bar      |               |
-
+|
 ### Erasing session
 
 | Event                                  | category | method      | object              | value      | extras  |
