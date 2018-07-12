@@ -20,7 +20,7 @@ Notes:
 
 ---
 
- 1. From within the `focus-ios` directory run: `../ios-l10n-scripts/scripts/export-locales-focus.sh`
+ 1. From within the `focus-ios` directory run: `../ios-l10n-scripts/export-locales-focus.sh`
  2. `cd focusios-l10n`
  3. `git remote add <your username> git@github.com:<your username>/focusios-l10n.git`
  4. `git push <your username> <branch name>`
