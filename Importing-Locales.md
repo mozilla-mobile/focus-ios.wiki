@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Xcode 8.3.3
+- Xcode 9.1
 - Mac Homebrew
 - Go 1.8.x (`brew install go`)
 
