@@ -31,9 +31,10 @@ This is completely manual through Xcode:
   - ContentBlocker/el.lproj/InfoPlist.strings
   - ScreenshotTests/el.lproj/InfoPlist.strings
   - XCUITest/el.lproj/InfoPlist.strings
-- Edit the following two files:
+- Edit the following three files:
   - `Blockzilla/el.lproj/InfoPlist.strings`: Remove the first entry `/* (No Commment) */ "CFBundleName" = "$(PRODUCT_NAME)";` - This gets imported incorrectly and should not be in that file.
   - `ContentBlocker/el.lproj/InfoPlist.strings`: Fully replace the contents with `/* No Strings */` and make sure there is a newline in that file.
+  - Remove the entire OpenInFocus InfoPlist.strings file. This gets imported and should not be. Simply deleting the file solves a few problems.
 
 Repeat this process for every new locale that you wish to import.
 
