@@ -23,7 +23,7 @@ Notes:
  1. From within the `focus-ios` directory run: `../ios-l10n-scripts/export-locales-focus.sh`
  2. `cd focusios-l10n`
  3. `git remote add <your username> git@github.com:<your username>/focusios-l10n.git`
- 4. `git push <your username> <branch name>`
+ 4. `git push <your username> <branch name>` The script automatically creates the branch for you. You just need to grab its name to push in this step.
  5. Create a PR of your l10n changes and submit it to @flod and @delphine for review
 
 The first step will automatically:
