@@ -108,7 +108,10 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Find in page bar closed                | action   | close                 | find_in_page_bar|               |            |
 | Quick add custom domain tapped         | action   | click                 | quick_add_custom_domain_button  |            |
 | Drag from URL bar to another app       | action   | drag                  | search_bar      |               |            |
-| Drop a URL onto URL bar                | action   | drop                  | search_bar      |               |            |
+| Drop a URL onto URL bar                | action   | drop                  | search_bar      |               |            | 
+| Erase and open with Siri               | action   | siri                  | erase_and_open  |               |            |
+| Open favorite site with Siri           |  action  | siri                  | open_favorite_site |            |            |
+| Erase in the background with Siri      | action   | siri                  | erase_in_background |           |            |
 
 ### Erasing session
 
