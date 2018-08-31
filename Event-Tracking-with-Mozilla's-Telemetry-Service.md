@@ -112,6 +112,16 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Erase and open with Siri               | action   | siri                  | erase_and_open  |               |            |
 | Open favorite site with Siri           |  action  | siri                  | open_favorite_site |            |            |
 | Erase in the background with Siri      | action   | siri                  | erase_in_background |           |            |
+| Autocomplete tip displayed               | action   | show       | autocomplete_tip         |
+| Tracking protection tip displayed        | action   | show       | tracking_protection_tip  |
+| Request desktop tip displayed            | action   | show       | request_desktop_tip      |
+| Share tip displayed                      | action   | show       | tracker_stats_share_button                |
+| Biometric tip displayed                  | action   | show       | biometric_tip            |
+| Siri favorite tip displayed              | action   | show       | siri_favorite_tip        |
+| Siri erase tip displayed                 | action   | show       | siri_erase_tip           |
+| Biometric tip tapped                     | action   | click      | biometric_tip            |
+| Siri favorite tip tapped                 | action   | click      | siri_favorite_tip        |
+| Siri erase tip tapped                    | action   | click      | siri_erase_tip           |
 
 ### Erasing session
 
