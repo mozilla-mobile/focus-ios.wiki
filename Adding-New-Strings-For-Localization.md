@@ -13,7 +13,7 @@ Notes:
 | Prerequisites |
 | ----------------------------------------------------------------------------------- |
 | You have [ios-l10n-scripts]( https://github.com/mozilla-mobile/ios-l10n-scripts) cloned into the same directory that has [focus-iOS](https://github.com/mozilla-mobile/focus-ios) (i.e., they are at the same level) - this clone *must* be named ios-l10n-scripts |
-| `virtualenv` is installed on your system. Instructions: [here]( https://github.com/mozilla-mobile/firefox-ios-build-tools#setup) |
+| `virtualenv` is installed on your system. Instructions: [here](https://virtualenv.pypa.io/en/stable/installation/) |
 | Your PR  has been approved and you are working from `master` |
 | The app version number is correct |
 | You have a fork of [focusios-l10n](http://github.com/mozilla-l10n/focusios-l10n) to make PRs from |
