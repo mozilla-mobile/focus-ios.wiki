@@ -17,7 +17,7 @@ Notes:
 | Your PR  has been approved and you are working from `master` |
 | The app version number is correct |
 | You have a fork of [focusios-l10n](http://github.com/mozilla-l10n/focusios-l10n) to make PRs from |
-| You have Xcode 10 installed and have used `xcode-select -s` to select the Xcode 10.0 tools. |
+| You have Xcode 10 installed and have used `xcode-select -s` to select the Xcode 10 tools. |
 
 ---
 
