@@ -14,7 +14,7 @@ The process for importing locales in Focus is unfortunately mostly manual. It ha
 
 This is completely manual through Xcode:
 
-- `git clone git@github.com:mozilla-mobile/focus.git`
+- `git clone git@github.com:mozilla-mobile/focus-ios.git`
 - `git clone git@github.com:mozilla-l10n/focusios-l10n.git`
 - open Blockzilla.xcodeproj
 - Select the Blockzilla project. Under the *Editor* menu you should now see *Import Localizations...*
@@ -45,12 +45,21 @@ Commit these changes with a message like `New locales: el, af`
 
 Updating locales that are already in the project is a lot simpler fortunately.
 
+Start by cloning the Focus iOS and the l10n project:
+- `git clone git@github.com:mozilla-mobile/focus-ios.git`
+- `git clone git@github.com:mozilla-l10n/focusios-l10n.git`
+
 Install *Go* and one dependency that the `import-locales.go` command has:
 
 ```
 brew install go
 mkdir ~/go
 go get github.com/st3fan/xliff
+```
+
+Go into the focus-ios folder:
+```
+cd focus-ios
 ```
 
 Now run the following for every locale that you want to update:
