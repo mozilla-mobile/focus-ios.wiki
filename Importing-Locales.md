@@ -61,7 +61,7 @@ go run import-locales.go ../focusios-l10n/el/focus-ios.xliff
 
 The command will verify/validate the XLIFF file. It will refuse to import files that are incomplete or invalid. It will also refuse to import locales that are not yet part of the project. Follow the instructions above to import a new one. Repeat this process for every new locale that you wish to import.
 
-It is also save to run:
+It is also safe to run:
 
 ```
 go run import-locales.go ../focusios-l10n/{??,???,??-??}/focus-ios.xliff 
