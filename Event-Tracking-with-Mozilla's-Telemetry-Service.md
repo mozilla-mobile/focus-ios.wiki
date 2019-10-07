@@ -1,1 +1,0 @@
-This documentation has been moved into the main repository: https://github.com/mozilla-mobile/focus-ios/tree/master/Documentation/Telemetry.md
