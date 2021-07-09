@@ -1,5 +1,9 @@
 This page is meant as guidance for all future releases to ensure we do not forget any crucial steps. It is assumed that by this point you have already exported strings for l10n to localize, and tested thoroughly.
 
+## Branches & Tags
+
+It is important to understand how we use branches and tags. Below is a description how their meaning within Firefox Focus and how we use them. In the Release Process section below there is more practical guidance on how and when to create branches and tags.
+
 ### Release Branches
 
 For every major release we create a release branch like `releases_v34`. This branch is created from `main` at the point in time when we have decided that `main` reflects the changes we want in the upcoming release.
@@ -35,6 +39,8 @@ Examples of past releases:
  - [v34.0.0](https://github.com/mozilla-mobile/focus-ios/releases/tag/v34.0.0) - The final release of Focus 34
 
 Right now releases are created manually through the GitHub Releases UI. We try to give the releases consistent versioning, names and descriptions. The above v34 release is a good example.
+
+## Release Process
 
 ### New Major Release Checklist
 
