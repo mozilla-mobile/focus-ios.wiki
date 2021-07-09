@@ -42,11 +42,29 @@ Right now releases are created manually through the GitHub Releases UI. We try t
 
 ## Release Process
 
-### New Major Release Checklist
+### New Major Release
 
-1. [Bump the version number update build numbers](https://github.com/mozilla-mobile/focus-ios/commit/b4dc4b32665070ab2a54efbcf32265469f7c0cfb)
-2. [Import localization from l10n](https://github.com/mozilla-mobile/focus-ios/wiki/Importing-Locales)
-3. Make sure link for "what's new" SUMO article is ready
-    > It should live at: whats-new-focus-ios-MAJOR_VERSION_NUMBER (e.g. whats-new-focus-ios-7). The full string can be found [here](https://github.com/mozilla-mobile/focus-ios/blob/917f0bb61fd66cba26d33f0cc447acc00c0bfb62/Blockzilla/SupportUtils.swift#L18) where 'escaped topic' is the aforementioned string.
-4. [Create a new GitHub release](https://github.com/mozilla-mobile/focus-ios/releases)
-5. Upload the master build for Focus and Klar to iTunes Connect from the BuddyBuild Dashboard
+The steps below describe how to create a new major release:
+
+### 1. Make sure that the `main` branch reflects the product that we want to ship.
+
+...
+
+### 2. Create a new release branch
+
+Create a release branch with the name `releases_vXX` where XX is the major version number we want to ship. This can be done through git CLI or IDE or simply on the GitHub website.
+
+### 3. Set the version number
+
+Set the version number to XX in the following files by modifying the `CFBundleShortVersionString` key. 
+
+ - `Blockzilla/Info.plist`
+ - `ContentBlocker/Info.plist`
+ - `FocusIntentExtension/Info.plist`
+ - `OpenInFocus.plist`
+
+Commit this as `Version bump to XX.0`. [Example commit for the v35 release.](https://github.com/mozilla-mobile/focus-ios/commit/ef9848cabc36bdb866cc689f1dc527d4570ee7d9)
+
+### 4. Create a GitHub Release
+
+TODO
