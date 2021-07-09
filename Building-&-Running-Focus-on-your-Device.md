@@ -1,4 +1,4 @@
-> The information in this wiki page is not up to date anymore.
+> 🚨 The information in this wiki page is not up to date anymore.
 
 💡 *Note: In order to run Focus on your device, your email must be added to the Mozilla organization so you have code signing privileges. This is something we can hopefully get around in the future.*
 
