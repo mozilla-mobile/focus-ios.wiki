@@ -1,3 +1,10 @@
+# The Adjust SDK was completely removed from Focus iOS in v8.1.5 which shipped Sep 1, 2020.
+
+
+
+
+
+
 > **If there is anything in this document that is not clear, is incorrect, or that requires more detail, please file a request through a [Github](https://github.com/mozilla-mobile/focus/issues) or [Bugzilla](https://bugzilla.mozilla.org/enter_bug.cgi?product=Focus&component=General). Also feel free to submit corrections or additional information.**
 
 > **NOTE: As of v3.3, the Adjust SDK is completely excluded from Firefox Klar. Prior to v3.3, it was used in both Firefox Focus and Firefox Klar for install tracking. Also, prior to v3.3, the Adjust SDK was used in both Firefox Focus and Firefox Klar for event tracking. It is no longer used for event tracking in either product.**
