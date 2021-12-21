@@ -75,4 +75,4 @@ Currently screenshots are taken only for Focus, but that can be changed here: ht
 The device used can be also modified in same script: https://github.com/mozilla-mobile/focus-ios/blob/main/l10n-screenshots.sh#L33
 
 
-For more info contact Mobile Test Engineering team, slack : #mobile-testeng
+For more info contact [Mobile Test Engineering team](https://mana.mozilla.org/wiki/display/MTE/Mobile+Test+Engineering), slack : [#mobile-testeng](https://mozilla.slack.com/archives/C02KDDS9QM9)
