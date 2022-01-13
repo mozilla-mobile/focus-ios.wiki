@@ -11,3 +11,6 @@ Once you have a local build and you can run it in either the Simulator or on a r
  - `NimbusAppChannel` → `release`
 
 At this point when you start Focus, it will connect to the Nimbus staging server and fetch experiments from it.
+
+## Accessing the Secret Menu
+
