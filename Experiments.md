@@ -36,3 +36,5 @@ You can make the following changes:
  - You can change server Nimbus environment that Focus talks to (Prod or Stage)
  - You can make Nimbus look in the Preview collection instead of the Live collection
  - You can see all the experiments that are available and opt-in or opt-out of a specific branch
+
+> **Important:** Changing any of the above settings will require a full restart of the app. You will have to stop the app fully by swiping it away in the iOS app switcher and then start it again.
