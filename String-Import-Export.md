@@ -30,3 +30,9 @@ When the Pull Request is created, CI will build it as usual. If there are no err
 
 ## String Export
 
+When new strings are introduced in the application, by adding them to [Blockzilla/UIConstants.swift](https://github.com/mozilla-mobile/focus-ios/blob/main/Blockzilla/UIConstants.swift), these strings need to be exposed to [Pontoon](https://pontoon.mozilla.org) where the localization community can translate them.
+
+Exporting the strings is a manual process that involves running the `tools/export-strings.sh` script. Simply run this script from the command line and it will do the following things:
+
+ - Check out a copy of the [https://github.com/mozilla-l10n/focusios-l10n](https://github.com/mozilla-l10n/focusios-l10n) repository
+ - 
