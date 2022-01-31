@@ -1,1 +1,1 @@
-[Api.focus ](curl https://api.stripe.com/v1/coupons \   -u sk_test_IKYCHOAmUhC7IPTdaoVtO58D: \   -d "percent_off"=20 \   -d "duration"="once")_
+This documentation has been moved into the main repository: https://github.com/mozilla-mobile/focus-ios/tree/master/Documentation/Telemetry.md
