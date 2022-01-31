@@ -24,22 +24,13 @@ There is no need to install the command line tools as these are embedded in Xcod
 sudo xcode-select -s /Applications/Xcode.app
 ```
 
-### 2. Install Brew and required dependencies.
-
-Follow the instructions on [brew.sh](https://brew.sh/) to install HomeBrew and then install the following programs:
-
-```
-brew update
-brew install python3
-```
-
-### 3. Clone the project
+### 2. Clone the project
 
 ```
 git clone git@github.com:mozilla-mobile/focus-ios.git
 ```
 
-### 4. Bootstrap the project
+### 3. Bootstrap the project
 
 ```
 cd focus-ios
