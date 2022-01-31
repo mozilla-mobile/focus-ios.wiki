@@ -4,7 +4,7 @@
 
 ### Testing Experiments on TestFlight or Release builds
 
-If you want to test an experiment in an official TestFlight or Release build, you do not have to do anything special and you can skip to the _Accessing the Secret Menu_ section. Both TestFlight and Release builds are properly setup to talk to the Nimbus prod and stage servers.
+If you want to test an experiment in an official TestFlight or Release build, you do not have to do anything special and you can skip to the _Testing Options through the Internal Settings_ section. Both TestFlight and Release builds are properly setup to talk to the Nimbus prod and stage servers.
 
 ### Implementing/Testing Experiments from Xcode
 
@@ -27,7 +27,7 @@ Once you have a local build and you can run it in either the Simulator or on a r
 
 Do not commit the change to `Info.plist`. These values should not be in the repository.
 
-## Accessing the Secret Menu
+## Testing Options through the Internal Settings
 
 To facilitate development and testing of experiments, Focus has a secret menu where you can change how Nimbus works. This menu is hidden but you can activate it by going to the _About Focus_ screen and then tapping five times on the logo. Fully close the settings and the next time you open them, there should be a _Internal Settings_ section at the bottom.
 
