@@ -1,6 +1,4 @@
-> **If there is anything in this document that is not clear, is incorrect, or that requires more detail, please file a request through a [Github](https://github.com/mozilla-mobile/focus-ios/issues)**
-
-Firefox Focus for iOS uses [Sentry](https://sentry.io) for crash and exception reporting. This kind of reporting gives Mozilla invaluable insight as to why Firefox Focus for iOS crashes or incorrectly behaves. It is one of the key methods we use to improve the product in terms of stability.
+Firefox Focus for iOS uses [Sentry](https://sentry.io) for crash and exception reporting. This kind of reporting gives Mozilla  insight as to why Firefox Focus for iOS crashes or incorrectly behaves. It is one of the key methods we use to improve the product in terms of stability.
 
 This page explains how Sentry works, how the various parts interact and what kind of data it sends back to Mozilla.
 
@@ -8,11 +6,15 @@ This page explains how Sentry works, how the various parts interact and what kin
 
 [Sentry](https://sentry.io) is an open source crash reporting and aggregation platform. Both the client SDK, [github.com/getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa), and the server, [github.com/getsentry/sentry](https://github.com/getsentry/sentry), are open source.
 
-The server is hosted and maintained by Mozilla. There are no third-parties involved, all crash reports to directly from Firefox Focus for iOS to the Sentry server hosted by Mozilla.
+Since January 2022 we use the Sentry service hosted at sentry.io. Previously Mozilla hosted their own server. This means crash reports are sent and stored on sentry.io.
 
 On the client side Sentry is invisible. There are no parts to interact with. It reports crashes and fatal errors back to Mozilla in the background. Sentry is enabled when the *Send usage data* switch in the *Firefox Focus for iOS* settings is enabled by the user. By default this switch is enabled, it is an *opt-out* mechanism.
 
-On the server side there is a dashboard that the Firefox Focus for iOS team uses to look at incoming crash reports. The dashboard lets us inspect the crash report in detail and for example see where in the application the crash happened, what version of the application was used and what version of iOS was active. Below is an overview of all the attributes that are part of a crash report.
+On the server side there is a dashboard that the Firefox Focus for iOS team uses to look at incoming crash reports. The dashboard lets us inspect the crash report in detail and for example see where in the application the crash happened, what version of the application was used and what version of iOS was active.
+
+We make sure that no personally identifying information is sent as part of crash reports. For example we make sure we do not attach URLs to crash reports and we also scrub information like your IP address.
+
+Below is an overview of all the attributes that are part of a crash report.
 
 ## Sentry Reports
 
