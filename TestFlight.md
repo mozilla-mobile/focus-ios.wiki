@@ -43,3 +43,5 @@ When making a build available for testing, TestFlight will ask for a _What To Te
  - This build features shortcuts to your favorite sites
 
 In general it is nice to give people a bit of feedback on what is new or what they can try out.
+
+> Note that Bitrise always builds both Focus and Klar automatically, but we need to publish the builds to users manually and for both products.
