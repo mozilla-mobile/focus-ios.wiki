@@ -10,7 +10,7 @@ We send three kinds of builds to TestFlight:
 
  - Nightly Builds of _Focus 9000_ to our _Internal Testers_
  - Release Builds like _Focus 97.0_ and _Focus 98.0-RC.1_ to our _Internal Testers_
- - Pre-release Builds of _Focus 9000_ to our _Public Testers_
+ - Beta Builds of _Focus 9000_ and _Klar 9000_ to our _Public Testers_
 
 Focus 9000 exists to make it easier to send builds to TestFlight without needing to ask Apple for a review every time we upgrade the version number of Focus.
 
@@ -30,6 +30,16 @@ These builds are triggered in Bitrise through the creation of a release tag. The
 
 > Note that Release Builds do not go to public testers. They are only for internal verification.
 
-## Pre-Release Builds
+## Beta Builds
 
-TODO
+The Beta builds are those that the general public can try out. All these builds have the same version, 9000.0, but of course an incrementing build number.
+
+These builds are picked manually by going in to _AppStoreConnect_ to the _TestFlight_ settings for Focus and Klar and then adding a new build to the _Public TestFlight Group_ group. This build must be a 9000.0 one so usually we just pick the latest available that was created as part of the Nightly task.
+
+When making a build available for testing, TestFlight will ask for a _What To Test_ text. This is shown in the TestFlight app on people's devices when they get notified that a new build is available. We've kept that simple or detailed depending on the build. For example:
+
+ - This build is the first release candidate for Focus 98
+ - In this build we have moved the application menu to the top toolbar for easier access.
+ - This build features shortcuts to your favorite sites
+
+In general it is nice to give people a bit of feedback on what is new or what they can try out.
