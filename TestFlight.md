@@ -28,6 +28,8 @@ Release builds that are triggered through the process described in [New Release 
 
 These builds are triggered in Bitrise through the creation of a release tag. The Bitrise plan that is executed is the same `release` plan as for Nightly builds, except it will build from a tag on a release branch.
 
+> Note that Release Builds do not go to public testers. They are only for internal verification.
+
 ## Pre-Release Builds
 
 TODO
