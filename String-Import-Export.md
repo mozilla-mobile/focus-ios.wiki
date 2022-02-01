@@ -72,4 +72,6 @@ Changes not staged for commit:
 
 With the final `git push` you will be presented a URL to create the Pull Request. Or visit [github.com/mozilla-l10n/focusios-l10n](https://github.com/mozilla-l10n/focusios-l10n) and create the PR from there from the branch just pushed.
 
+This Pull Request needs a review by the l10n team before it can be merged. This can be coordinated on Slack.
+
 > Note that you need to be added as a contributor to the [github.com/mozilla-l10n/focusios-l10n](https://github.com/mozilla-l10n/focusios-l10n) repository.
