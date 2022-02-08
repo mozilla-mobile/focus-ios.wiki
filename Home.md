@@ -11,5 +11,6 @@
 ## Releases
 
  * [String Import/Export](https://github.com/mozilla-mobile/focus-ios/wiki/String-Import-Export)
+ * [Branches & Tags](https://github.com/mozilla-mobile/focus-ios/wiki/Branches-&-Tags)
  * [Creating Releases](https://github.com/mozilla-mobile/focus-ios/wiki/Creating-Releases)
  * [TestFlight](https://github.com/mozilla-mobile/focus-ios/wiki/TestFlight)
