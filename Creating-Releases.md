@@ -24,7 +24,8 @@ Set the version number to XX in the following files by modifying the `CFBundleSh
  - `Blockzilla/Info.plist`
  - `ContentBlocker/Info.plist`
  - `FocusIntentExtension/Info.plist`
- - `OpenInFocus.plist`
+ - `OpenInFocus/Info.plist`
+ - `Widgets/Info.plist`
 
 This can also be done with the `tools/set-version.sh` command:
 
@@ -34,6 +35,7 @@ Changing CFBundleShortVersionString in Blockzilla/Info.plist from 9000 to 99.0
 Changing CFBundleShortVersionString in ContentBlocker/Info.plist from 9000 to 99.0
 Changing CFBundleShortVersionString in FocusIntentExtension/Info.plist from 9000 to 99.0
 Changing CFBundleShortVersionString in OpenInFocus/Info.plist from 9000 to 99.0
+Changing CFBundleShortVersionString in Widgets/Info.plist from 9000 to 99.0
 ```
 
 Commit this as `Version bump to XX.0`. [Example commit for the v35 release.](https://github.com/mozilla-mobile/focus-ios/commit/ef9848cabc36bdb866cc689f1dc527d4570ee7d9)
