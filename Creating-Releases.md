@@ -44,10 +44,10 @@ Commit this as `Version bump to XX.0`. [Example commit for the v35 release.](htt
 
 As a final step, create a release through the GitHub website:
 
- - Tag: v35.0.0-rc.1
- - Branch: releases_v35
- - Name: Focus / Klar v35.0.0-rc.1
- - Description: "This is the first release candidate of Focus/Klar v35."
+ - Tag: v110.0
+ - Branch: releases_v110
+ - Name: Focus / Klar v110.0
+ - Description: "v110"
  - Prerelease: Yes
 
 See previous releases for examples of descriptions.
