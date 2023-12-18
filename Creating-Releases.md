@@ -27,10 +27,10 @@ Set the version number to XX in the following files by modifying the `CFBundleSh
  - `OpenInFocus/Info.plist`
  - `Widgets/Info.plist`
 
-This can also be done with the `tools/set-version.sh` command:
+This can also be done with the `focus-ios/focus-ios-tests/tools/set-version.sh` command:
 
 ```
-$ tools/set-version.sh 99.0
+$ focus-ios/focus-ios-tests/tools/set-version.sh 99.0
 Changing CFBundleShortVersionString in Blockzilla/Info.plist from 9000 to 99.0
 Changing CFBundleShortVersionString in ContentBlocker/Info.plist from 9000 to 99.0
 Changing CFBundleShortVersionString in FocusIntentExtension/Info.plist from 9000 to 99.0
